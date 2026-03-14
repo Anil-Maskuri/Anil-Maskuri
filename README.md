@@ -6,7 +6,7 @@ Strong communication and collaboration skills gained through active volunteering
 
 Recently completed Excel certification and skilled in PowerPoint, enhancing data analysis and presentation capabilities.
 
-
+Linked Profile : www.linkedin.com/in/anil-maskuri
 
 
 Tech
