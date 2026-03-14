@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi, I'm Anil Maskuri -👋
+Motivated and detail-oriented engineering student with hands-on experience in Android development, IOT . Adept at 
+developing mobile applications and working with Python and SQL for data-driven solutions.
 
-<!--
-**Anil-Maskuri/Anil-Maskuri** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Strong communication and collaboration skills gained through active volunteering and national-level competitions. 
 
-Here are some ideas to get you started:
+Recently completed Excel certification and skilled in PowerPoint, enhancing data analysis and presentation capabilities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+Tech
+Python, REST API, Django, , JavaScript, HTML/CSS, MySQL, Git, java, , GitHub Actions
+
+Projects :
+1. Personalized Diet Recommendation System
+2. EV CHARGING STATION SLOT BOOKING GitHub
+3. Radar–Vision Pedestrian Detection for Autonomous Vehicles
+
