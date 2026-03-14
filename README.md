@@ -10,7 +10,7 @@ Linked Profile : www.linkedin.com/in/anil-maskuri
 
 
 Tech
-Python, REST API, Django, , JavaScript, HTML/CSS, MySQL, Git, java, , GitHub Actions
+Python,  Django, , JavaScript, HTML/CSS, MySQL, Git, java, , GitHub Actions
 
 Projects :
 1. Personalized Diet Recommendation System
